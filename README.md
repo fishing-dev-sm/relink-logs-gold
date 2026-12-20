@@ -1,6 +1,6 @@
 # relink-logs-gold (gold-rules fork)
 
-[![GitHub License](https://img.shields.io/github/license/fishing-dev-sm/relink-logs-gold)](./LICENSE)
+[![License: MITNC-1.0 + MIT](https://img.shields.io/badge/license-MITNC--1.0%20%2B%20MIT-red.svg)](./LICENSE)
 
 # Windows Defender / Virus
 
